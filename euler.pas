@@ -50,11 +50,10 @@ begin
   if n > 20 then
     WriteLn('Advertencia: Valores de n mayores a 20 pueden generar perdida de precision o desbordamiento.');
 
-  { Inicializa en 1 (termino base x^0 / 0!) y acumula la serie de Taylor hasta n }
+  { Inicializa en 1 (termino base x^0 / 0!) y acumula la serie de Taylor hasta n}
   suma := 1;
   for i := 1 to n do
     suma := suma + (Potencia(x, i) / Factorial(i));
 
-  { Muestra la aproximacion final formateada a 6 decimales }
   WriteLn('El valor aproximado de e^', x:0:2, ' es: ', suma:0:6);
 end.

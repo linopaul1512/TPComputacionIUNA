@@ -20,7 +20,7 @@ type
   { Arreglo estatico para almacenar todos los empleados registrados }
   TVectorEmpleados = array[1..MAX_EMPLEADOS] of TEmpleado;
 
-{ Lee y valida una opcion entera del menu dentro del rango [minOpc..maxOpc] }
+
 function LeerOpcionMenu(minOpc, maxOpc: Integer): Integer;
 var
   entrada: String;
